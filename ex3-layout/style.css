@@ -1,0 +1,114 @@
+/* ===== YOUR CODE — Exercise 3 (Layout: Flexbox & Grid) ===== */
+/* Do not edit base.css or index.html. Write only in this file.   */
+/* Write your short answers INSIDE the ANSWER comments (English).  */
+
+/* =========================================================== */
+/*                       FLEXBOX ONLY                          */
+/* =========================================================== */
+
+/* ---------- PART A – Navbar ---------- */
+.navbar {
+  display: flex;
+  align-items: center;
+
+}
+.login {
+  margin: auto;
+}
+/* A3 ANSWER: space-between spreads all the items out evenly, so the links would not stay
+   next to the logo on the left. I used margin-left: auto on Login instead. It takes all the
+   free space and pushes only Login to the right, and the other items stay together. */
+
+/* ---------- PART B – Hero ---------- */
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.badge {
+    align-self: flex-start;
+}
+
+/* ---------- PART C – Proportions ---------- */
+.stats {
+    display: flex;
+}
+.stat {
+    flex-basis: 200
+}
+.stat-a {
+    flex-grow: 1;
+}
+.stat-b {
+    flex-grow: 2;
+}
+.stat-c {
+    flex-grow: 1;
+}
+/* C2 ANSWER: flex-grow only shares the space left after each item takes its own size.
+   A, B and C start with different sizes because of their content, so B is not exactly
+   twice A. flex-basis: 0 makes them all start equal, so the ratio is exact. */
+
+/* =========================================================== */
+/*                        GRID ONLY                            */
+/* =========================================================== */
+
+/* ---------- PART D – Page layout ---------- */
+.page {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: auto 1fr auto;
+    gap: 1em;
+
+}
+.page header {
+    grid-column: 1 / 3;
+    grid-row: 1 / 2;
+
+}
+.page footer {
+    grid-column: 1 / 3;
+    grid-row: 3 / 4;
+}
+.page aside {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+
+}
+.page main {
+    grid-column: 1 / 3;
+    grid-row: 2 / 3;
+}
+
+/* ---------- PART E – Gallery (DEBUG: this code has bugs) ---------- */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 100px);
+  gap: 10px 20px;
+}
+.g1 {
+  grid-column: 1 / span 2;
+  grid-row: 1 / 3;
+}
+/* E3 ANSWER (one line per bug: what was wrong -> your fix):
+   Bug 1: It said display: flex, so the grid rules did nothing -> changed it to display: grid.
+   Bug 2: The columns were fixed at 100px, so they did not fill the 600px -> used repeat(3, 1fr).
+   Bug 3: The gap numbers were the wrong way round -> row gap is first, so gap: 10px 20px.
+   Bug 4: "spam" was a typo, so the span did not work -> changed it to span.
+*/
+
+/* =========================================================== */
+/*                 YOUR CHOICE: FLEXBOX OR GRID                */
+/* =========================================================== */
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+/* F3 ANSWER : I chose Flexbox because flex-wrap fills each row, and justify-content: center
+   centers every row on its own, so the last row of 2 cards is centered. With Grid, the cards
+   sit in fixed columns, so the last 2 cards would stick to the left instead of the center */

@@ -1,0 +1,39 @@
+/* ===== base.css — PROVIDED. DO NOT MODIFY. (colors, sizes, spacing only) ===== */
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f5f2ea; color: #222; }
+.part { margin: 28px 0 8px; color: #1a3a5c; }
+
+/* Part A – Navbar */
+.navbar { width: 900px; height: 80px; background: #1a3a5c; }
+.logo { font-size: 26px; font-weight: bold; color: #fff; padding: 10px 16px; }
+.nav-link { background: #e67e22; color: #fff; padding: 8px 14px; text-decoration: none; margin-right: 6px; }
+
+/* Part B – Hero */
+.hero { width: 900px; height: 300px; background: #2f6f4f; color: #fff; }
+.hero h2, .hero p { margin: 4px 0; }
+.badge { background: #c0392b; color: #fff; padding: 4px 10px; font-weight: bold; }
+.btn { background: #ffd36b; color: #222; padding: 10px 18px; text-decoration: none; font-weight: bold; }
+
+/* Part C – Proportions */
+.stats { width: 800px; background: #e0d9c5; margin-bottom: 14px; }
+.stat { height: 60px; line-height: 60px; text-align: center; font-weight: bold; color: #fff; }
+.stat-a { background: #1a3a5c; }
+.stat-b { background: #2f6f4f; }
+.stat-c { background: #8e44ad; }
+
+/* Part D – Page layout */
+.page { width: 800px; height: 420px; background: #e0d9c5; }
+.page > * { padding: 10px; color: #fff; font-weight: bold; }
+.page header { background: #1a3a5c; }
+.page main { background: #2f6f4f; }
+.page aside { background: #b35900; }
+.page footer { background: #8e44ad; }
+
+/* Part E – Gallery */
+.gallery { width: 600px; background: #e0d9c5; }
+.gallery > div { background: #2f6f4f; color: #fff; font-size: 24px; font-weight: bold; text-align: center; padding-top: 10px; }
+.gallery .g1 { background: #b35900; }
+
+/* Part F – Cards */
+.cards { width: 900px; background: #e0d9c5; }
+.card { width: 200px; height: 90px; margin: 5px; background: #b35900; color: #fff; font-size: 28px; text-align: center; line-height: 90px; }
